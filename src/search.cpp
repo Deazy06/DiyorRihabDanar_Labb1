@@ -30,7 +30,7 @@ bool binary_search(const std::vector<int>& values, int target, std::size_t& resu
             return true;
         } else if (values[mid] < target) {
             low = mid + 1;
-        } else {
+        } else {            // 1, 2, 3, 4, 5, 6, 7 ,8 ,9 ,10
             high = mid - 1;
         }
     }
